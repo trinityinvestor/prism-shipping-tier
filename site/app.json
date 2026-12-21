@@ -1,7 +1,7 @@
 {
   "name": "Shipping tier",
   "shortName": "Shipping",
-  "live": "https://humuhumu33.github.io/prism-shipping-tier/",
+  "live": "https://trinityinvestor.github.io/prism-shipping-tier/",
   "purpose": "choose how an order ships from its weight, distance and membership. Send membership, weight, distance or items, separated by spaces; it answers standard, express, freight or refused, and invalid request for anything else.",
   "inputLabel": "Request: membership weight distance items",
   "placeholder": "gold 1200 300 2",
@@ -90,13 +90,13 @@
   "attestations": {
     "proof": {
       "id": "6125fa23f0b791ad23d44f9abc199641abb8849661172ab9070d59b6182ab3cf",
-      "url": "https://github.com/humuhumu33/prism-shipping-tier/actions/workflows/bootstrap.yml"
+      "url": "https://github.com/trinityinvestor/prism-shipping-tier/actions/workflows/bootstrap.yml"
     },
     "build": {
       "id": "printed by prismpm verify in every pages run",
-      "url": "https://github.com/humuhumu33/prism-shipping-tier/actions/workflows/pages.yml"
+      "url": "https://github.com/trinityinvestor/prism-shipping-tier/actions/workflows/pages.yml"
     }
   },
-  "repository": "https://github.com/humuhumu33/prism-shipping-tier",
-  "report": "https://github.com/humuhumu33/prism-shipping-tier/blob/main/TEMPLATE-VERIFICATION.md"
+  "repository": "https://github.com/trinityinvestor/prism-shipping-tier",
+  "report": "https://github.com/trinityinvestor/prism-shipping-tier/blob/main/TEMPLATE-VERIFICATION.md"
 }
